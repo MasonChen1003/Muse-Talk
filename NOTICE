@@ -1,0 +1,30 @@
+Muse-Talk
+A fork of Muse Gadget Everywhere (hypery11/muse-gadget-everywhere,
+Apache-2.0) with a simplified talk-first interface. Muse-Talk is an
+independent community project and is not affiliated with Meta.
+
+Muse Gadget Everywhere
+Copyright 2026 the project contributors.
+
+This product bundles unmodified upstream open source:
+
+- muse-gadget-sdk (meta/muse-gadget-sdk, Apache-2.0,
+  Copyright Meta Platforms, Inc. and affiliates), included as a git
+  submodule under vendor/. Upstream third-party notices (minimp3 CC0-1.0,
+  Adafruit GFX BSD-2-Clause, ESP-IDF/LVGL/SDL build-time components)
+  apply as documented in the upstream README.
+- Two native libraries built from pinned sources by scripts/build_native.py
+  and shipped for every ABI:
+  libmuse_wakeword.so (the Hey Muse wake word runner from muse-gadget-sdk,
+  with ExecuTorch (BSD), esp-nn (Apache-2.0), esp-micro-speech-features
+  (Apache-2.0, derived from the TensorFlow microfrontend, with KissFFT
+  BSD-3-Clause) and the LLVM libc++ runtime) and libopus.so (Opus 1.5.2,
+  BSD-3-Clause). The full license texts and the pinned versions are in
+  THIRD_PARTY_NOTICES.txt, which the app shows under Settings, Open-source
+  licenses.
+- Chaquopy (Python SDK for Android, chaquo.com) to embed the Python
+  interpreter. Check its license for your use.
+- Python packages installed at build time: cryptography, websockets
+  (and PyChromecast once tv.cast is enabled). Each keeps its own license.
+
+The Apache License does not cover the Jollybot avatar (upstream).
