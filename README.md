@@ -5,6 +5,13 @@
 
 ![把 Muse 當成你的家庭小管家](docs/home-butler.png)
 
+## 實拍影片
+
+[![Muse-Talk 實拍影片](https://img.youtube.com/vi/WhqrIJGQlLA/maxresdefault.jpg)](https://www.youtube.com/watch?v=WhqrIJGQlLA)
+
+點圖看 YouTube 實拍影片。
+
+
 把舊 Android 手機變成家裡的控制中心，像 Echo Show／Nest Hub 一樣的
 家庭小管家：常駐桌面顯示時間、天氣、新聞輪播，按一下說話，Muse 回答，
 文字顯示在右邊，聲音唸出來。硬體是你的舊手機，腦袋是 Muse。
